@@ -133,4 +133,4 @@ bundle install
 bundle exec jekyll build
 ```
 
-文件內容會產出到 ./_site 資料夾底下，直接透過瀏覽器開啟 ./_site/index.html 即可。
+文件內容會產出到 `./_site` 資料夾底下，直接透過瀏覽器開啟 `./_site/index.html` 即可。
